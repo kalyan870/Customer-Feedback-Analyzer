@@ -28,6 +28,11 @@ Teams often have more customer feedback than they can manually review. The conce
 
 ## Architecture
 
+![Customer-Feedback-Analyzer architecture map](docs/images/customer-feedback-analyzer-architecture.png)
+
+[Architecture notes](docs/architecture.md) · [Editable SVG](docs/images/customer-feedback-analyzer-architecture.svg)
+
+
 Proposed workflow (not verified against application source):
 
 1. Ingest customer feedback (proposed)
