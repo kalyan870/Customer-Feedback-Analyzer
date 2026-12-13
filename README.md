@@ -1,5 +1,7 @@
 # FeedbackIQ — Customer Feedback Analyzer
 
+[![GitHub repository](https://img.shields.io/badge/GitHub-kalyan870%2FCustomer-Feedback-Analyzer-181717?style=flat-square&logo=github)](https://github.com/kalyan870/Customer-Feedback-Analyzer) [![Primary language](https://img.shields.io/badge/Primary%20language--2563eb?style=flat-square)](https://github.com/kalyan870/Customer-Feedback-Analyzer) [![Hosted preview](https://img.shields.io/badge/Hosted%20preview-Open-2ea44f?style=flat-square)](https://react-9bhfes.onspace.build/)
+
 **A hosted prototype for collecting customer feedback and exploring sentiment, trends, and recurring themes.** This repository is the project showcase and documentation; it does not contain the hosted app's source code.
 
 <p align="center">
