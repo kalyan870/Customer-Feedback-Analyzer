@@ -1,70 +1,67 @@
-# Customer Feedback Analyzer
+# FeedbackIQ — Customer Feedback Analyzer
 
-Concept presentation for analyzing customer feedback and turning it into structured business insights.
+**A hosted prototype for collecting customer feedback and exploring sentiment, trends, and recurring themes.** This repository is the project showcase and documentation; it does not contain the hosted app's source code.
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Open%20App-2ea44f?style=for-the-badge)](https://customer-feedback-analyzer-three.vercel.app/)
+<p align="center">
+  <a href="https://react-9bhfes.onspace.build/"><strong>Open Feedback Form</strong></a>
+  ·
+  <a href="https://react-9bhfes.onspace.build/dashboard"><strong>Open Dashboard</strong></a>
+</p>
 
-![Customer Feedback Analyzer](customer-feedback-analyzer-three.vercel.app_.png)
+![Earlier FeedbackIQ concept dashboard](docs/images/feedbackiq-early-concept-dashboard.png)
 
-## Repository status
+*Earlier concept screenshot; the current hosted interface may look different.*
 
-This GitHub repository currently contains this README and two presentation images only. The application source, backend, model/provider configuration, sample data, and evaluation code are not included, so the described workflow cannot be reproduced from this repository.
+## What you can explore
 
-The linked Vercel URL returned an HTTP 200 app shell during review. That confirms the page responds, not that its analysis flows or backend are working.
+The hosted interface currently exposes these views:
 
-## Proposed capabilities
+- **Public form:** enter feedback with product, category, rating, and submission channel fields.
+- **Dashboard:** view sentiment summaries, rating and response counts, a sentiment trend chart, and recent feedback.
+- **Feedback browser:** review entries and filter by sentiment, product, or category; change the sort order.
+- **Analytics:** explore sentiment-over-time, score-gauge, and category-performance visualizations.
+- **Keyword view:** inspect a sentiment-colored keyword cloud and ranked terms.
 
-These are intended project capabilities, not verified features in this source repository:
+The interface displays sample-looking entries and summary values. Treat them as demonstration content: this repository does not include source data, an evaluation set, or evidence that the displayed percentages represent measured production accuracy.
 
-- Sentiment analysis for customer reviews
-- Theme and trend detection
-- AI-generated summaries and recommendations
-- Retrieval-Augmented Generation workflow
-- Interactive dashboard for exploring insights
+## Project context
 
-## Why it matters
+Customer feedback arrives through forms, app reviews, support conversations, and other channels. FeedbackIQ explores an interface for organizing those signals so a team can spot recurring concerns and decide what to investigate.
 
-Teams often have more customer feedback than they can manually review. The concept explores ways to turn unstructured reviews into signals that can support product, support, and business decisions.
+The hosted landing page describes the interface as AI-powered and shows claims such as **98% accuracy** and **under one second** analysis. Those claims have not been independently verified: the app source, model configuration, backend, and benchmark results are not included here.
 
-## Architecture
+## Visual concepts
 
-![Customer-Feedback-Analyzer architecture map](docs/images/customer-feedback-analyzer-architecture.png)
+The repository keeps the original concept artwork as reference material. These illustrations are **not verified diagrams of the hosted app's implementation**:
 
-[Architecture notes](docs/architecture.md) · [Editable SVG](docs/images/customer-feedback-analyzer-architecture.svg)
+![Proposed retrieval-augmented feedback workflow](docs/images/feedbackiq-proposed-rag-workflow.png)
 
+*Proposed RAG workflow concept. The depicted models, vector stores, services, and processing stages have not been confirmed in the hosted app.*
 
-Proposed workflow (not verified against application source):
+For the repository's conceptual architecture map, see [the architecture notes](docs/architecture.md) or the [editable SVG](docs/images/customer-feedback-analyzer-architecture.svg).
 
-1. Ingest customer feedback (proposed)
-2. Clean and prepare text data (proposed)
-3. Classify sentiment and identify themes (proposed)
-4. Retrieve relevant context (proposed)
-5. Generate concise insights and recommendations (proposed)
-6. Present results in a dashboard (proposed)
+## Repository scope
 
-![RAG architecture](RAG%20FOR%20CUSTOMER%20FEEDBACK%20ANALYZER.png)
+This repo contains the project overview, concept images, and architecture notes. It currently has no frontend or backend source, dependency manifest, API implementation, model/provider settings, sample dataset, or evaluation code. As a result, the hosted interface cannot be installed, reproduced, or audited from this repository.
 
-## Intended tech focus
+The hosted page identifies its UI stack as **React, TypeScript, and Tailwind CSS**. That is a statement shown by the hosted site, not a source-level verification from this repo. No model or retrieval stack is claimed here.
 
-Python • NLP • Generative AI • RAG • Data Analysis • Interactive Dashboards
+### Run locally
 
-## Live demo
+There are no local run or test commands because runnable application source and dependency files are not present.
 
-[Open Customer Feedback Analyzer](https://customer-feedback-analyzer-three.vercel.app/)
+## Before using real customer data
 
-## Getting started
+The public form asks for a name, email address, and feedback text. Use fictional test information while exploring. Before collecting real customer data, the app needs a documented privacy notice, retention and deletion policy, access controls, secure storage, and a clear account of any third-party AI processing.
 
-No installation or run command is available because the app source and dependency manifests are not present. The preview URL is retained from the project listing; validate its user flows before describing it as a working demo.
+## Suggested next steps
 
-## To make the project reproducible
+1. Add the actual frontend and backend source, with setup and deployment instructions.
+2. Document which routes and data are live versus demo-only, including persistence and API behavior.
+3. Identify each model/provider and its role; document prompts, limitations, and data handling.
+4. Add a representative, privacy-safe evaluation dataset and report measured quality and latency before publishing performance claims.
+5. Add automated checks for form validation, sentiment handling, filters, and failure states.
 
-Add the frontend and backend source, model/provider details, a safe sample dataset, dependency manifests, run instructions, and an evaluation plan. Do not claim an AI model, RAG implementation, or accuracy until the source and evaluation support those claims.
+## Maintainer
 
-## Author
-
-Built by [Kalyan](https://github.com/kalyan870).
-
-If this project is useful, consider trying the demo and sharing feedback.
-## Repository status and reproducibility
-
-This repository currently contains the overview, workflow notes, and presentation images, but not the application source or install files. The architecture above is a product workflow, not a verified code diagram. The hosted demo link is retained from the original project notes; availability may change. Add the frontend/backend source, model configuration, sample data, and run instructions to make the project reproducible.
+[Saragadam Kalyan](https://github.com/kalyan870)
